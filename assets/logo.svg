@@ -1,0 +1,20 @@
+<svg xmlns = "http://www.w3.org/2000/svg" width = "150" height = "150" viewBox = "76 40 104 160" role = "img" aria-label = "Monolith">
+    <defs>
+        <linearGradient id = "front" x1 = "0" y1 = "0" x2 = "0" y2 = "1">
+            <stop offset = "0" stop-color = "#3d4650"/>
+            <stop offset = "1" stop-color = "#161b22"/>
+        </linearGradient>
+        
+        <radialGradient id = "glow" cx = "0.5" cy = "0.5" r = "0.5">
+            <stop offset = "0" stop-color = "#3fb950" stop-opacity = "0.45"/>
+            <stop offset = "1" stop-color = "#3fb950" stop-opacity = "0"/>
+        </radialGradient>
+    </defs>
+
+    <polygon points = "84,64 100,48 172,48 156,64" fill = "#59636e" stroke = "#6e7781" stroke-linejoin = "round"/>
+    <polygon points = "156,64 172,48 172,176 156,192" fill = "#0d1117" stroke = "#444c56" stroke-linejoin = "round"/>
+    <rect x = "84" y = "64" width = "72" height = "128" fill = "url(#front)" stroke = "#6e7781"/>
+
+    <polyline points = "100,112 116,128 100,144" fill = "none" stroke = "#3fb950" stroke-width = "5" stroke-linecap = "round" stroke-linejoin="round"/>
+    <line x1 = "124" y1 = "146" x2 = "140" y2 = "146" stroke = "#3fb950" stroke-width = "5" stroke-linecap = "round"/>
+</svg>
