@@ -5,12 +5,12 @@
 <h1 align = "center">Monolith</h1>
 
 <p align = "center">
-    <strong>A hands-on path to infrastructure engineering.</strong><br>
-    Learning Linux, building practical skills, and documenting the work along the way.
+    <strong>A deep-learning repo for AI & ML.</strong><br>
+    Exploring artificial intelligence and machine learning concepts from the ground up.
 </p>
 
 <p align = "center">
-    <img src = "https://img.shields.io/badge/focus-Linux-3fb950?style=flat-square" alt = "Focus: Linux"> 
+    <img src = "https://img.shields.io/badge/focus-AI_%26_ML-3fb950?style=flat-square" alt = "Focus: AI & ML"> 
     <img src = "https://img.shields.io/badge/status-in%20progress-30363d?style=flat-square" alt = "Status: in progress">
 </p>
 
